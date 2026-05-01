@@ -54,7 +54,6 @@ node_modules/**
 # Google Apps Script / clasp
 /.clasprc.json
 .clasp.json
-appsscript.json
 
 # Environment / secrets
 .env

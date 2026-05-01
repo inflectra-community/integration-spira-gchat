@@ -1,0 +1,21 @@
+{
+  "name": "spira-gchat",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "tsc --project tsconfig.test.json && cucumber-js \"tests/features/**/*.feature\" --require \"dist-test/tests/step-definitions/**/*.js\" --require \"dist-test/tests/support/**/*.js\"",
+    "clasp:push": "clasp push"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.3.2",
+    "@types/chai": "^4.3.14",
+    "@types/node": "^20.12.7",
+    "chai": "^4.4.1",
+    "fast-check": "^3.18.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@google/clasp": "^2.4.2"
+  }
+}

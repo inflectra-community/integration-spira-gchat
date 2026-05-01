@@ -1,0 +1,11 @@
+tests/
+node_modules/
+dist/
+assets/
+*.test.ts
+tsconfig.json
+package.json
+package-lock.json
+.claspignore
+README.md
+.kiro/
