@@ -51,5 +51,22 @@ node_modules/**
 **/dist/**
 **/examples/**
 
-# Clasp
+# Google Apps Script / clasp
 /.clasprc.json
+.clasp.json
+appsscript.json
+
+# Environment / secrets
+.env
+.env.local
+
+# TypeScript build output
+*.js.map
+
+# Test output
+/reports/
+/cucumber-report.*
+
+# OS
+.DS_Store
+Thumbs.db
