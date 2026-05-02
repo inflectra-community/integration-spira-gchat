@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "test": "tsc --project tsconfig.test.json && cucumber-js \"tests/features/**/*.feature\" --require \"dist-test/tests/step-definitions/**/*.js\" --require \"dist-test/tests/support/**/*.js\"",
-    "clasp:push": "clasp push"
+    "clasp:push": "clasp push --force"
   },
   "devDependencies": {
     "@cucumber/cucumber": "^10.3.2",

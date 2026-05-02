@@ -1,11 +1,15 @@
-tests/
+**/node_modules/**
 node_modules/
+tests/
 dist/
+dist-test/
 assets/
-*.test.ts
+**/*.test.ts
 tsconfig.json
+tsconfig.test.json
 package.json
 package-lock.json
 .claspignore
 README.md
 .kiro/
+*.md
