@@ -61,6 +61,7 @@ node_modules/**
 
 # TypeScript build output
 *.js.map
+dist-test/
 
 # Test output
 /reports/
